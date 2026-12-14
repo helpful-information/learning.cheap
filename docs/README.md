@@ -35,6 +35,7 @@ The goal here is to spread _information_ that will be helpful, without taking si
   - [Scishow biology](https://www.youtube.com/playlist?list=PLB3FCEEAC84884760) Covers a _large_ variety of topics including tardigrades, epigenetics, mind reading, climate change, obesity, faster than light facts, jellyfish that live forever, blood transfusions, cannibalism, anxiety and more, hosted by Hank Green, Olivia Gordon, Michael Aranda, and Stefan Chin. 
   - [Smarter Ever Day Why are bugs attracted to light?](https://www.youtube.com/watch?v=oRqOohdLrJE)
   - [Crash Course Outbreak Science] Covers pathogens, how they work, what they do to us, how societies respond to outbreaks of pathogens, and ways we can work together to stop future outbreaks, hosted by Dr. Pardis Sabeti.
+  - [CrossCalc dihybrid cross calculator](https://crosscalc.com/) Covers Mendelian inheritance by letting you build Punnett squares: enter two parent genotypes to see the gametes, the 4x4 square and the genotype and phenotype ratios, with a worked Mendel 9:3:3:1 pea example. Free, no account needed.
     
 ### Business 
   - [Crash Course Business Soft Skills](https://www.youtube.com/playlist?list=PL8dPuuaLjXtMBsfP-lP28IFvfkISqJofM) Covers the fundamental interpersonal skills, finding a job and negotiating your position, working effectively alone and with a team, and career advancement and personal well-being, hosted by [Evelyn From the Internets](https://www.youtube.com/channel/UCCPHeV_9kyViBufLwBl9b5g).
