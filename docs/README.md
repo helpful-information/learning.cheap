@@ -98,6 +98,7 @@ The goal here is to spread _information_ that will be helpful, without taking si
   - [Healthcare Triage Parenting](https://www.youtube.com/playlist?list=PLkfBg8ML-gImS5gULgP7A_-8RGI3TYcrh) Covers sleep training for parents and infants, pregnancy myths, infant mortality, and how moving impacts kids.
   - [Healthcare Triage Medicine and Drugs](https://www.youtube.com/playlist?list=PLkfBg8ML-gImYw6AMK7LPfuj0W9NHQr3S) Covers antidepressants, cocaine, booze/liquor, marijuana, shrooms, LSD, and the FDA.
   - [Healthcare Triage International Health Care Systems](https://www.youtube.com/playlist?list=PLkfBg8ML-gIngk82SUbTp6Og_KkYfJ6oF) Covers the healthcare systems in the United Kingdom, the United States, Australia, France, Switzerland, Germany, Singapore, and Taiwan.
+  - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) Covers 41 evidence-based clinical and nutrition calculators (BMI, BMR, eGFR, blood pressure, WHO Asia-Pacific waist-to-height ratio), 5 `SKILL.md` health guides, and multilingual references across 15 languages. Free, no account needed; repository content is CC BY 4.0.
 
 ### Math
   - [Statistics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNM_Y-bUAhblSAdWRnmBUcr) Covers the intro to statistics, describing and collecting data, working with distributions, creating models with existing data, and making predictions and statistics in the real world, hosted by Adriene Hill.
